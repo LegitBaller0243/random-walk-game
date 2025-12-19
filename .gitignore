@@ -1,0 +1,15 @@
+# Build artifacts
+*.o
+*.exe
+*.out
+build/
+.vscode/
+
+# Debugging files
+main.dSYM/
+
+main
+
+
+# OS files
+.DS_Store
